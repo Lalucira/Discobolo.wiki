@@ -1,6 +1,6 @@
 ### Índice ###
 - [Sobre Discobolo](#Sobre-discobolo)
--     [Tecnologías Utilizadas](#Tecnologías-utilizadas)
+   - [Tecnologías Utilizadas](#Tecnologías-utilizadas)
 - [Funcionalidades](#Funcionalidades)
 - [Manual de usuario](#Manual-de-usuario)
 
