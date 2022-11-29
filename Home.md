@@ -21,4 +21,6 @@ Discobolo está siendo desarrollado empleando las siguientes herramientas:
 
 ### Manual de usuario ###
 #### Instalación ####
-//TODO
+Para instalar la aplicación se debe acceder a la sección de releases de nuestro github y descargar la ultima versión de la apk en el dispositivo movil.
+Una vez hecho esto se debe permitir la instalación de aplicaciones de terceros desde los ajustes del dispositivo.
+Por ultimo se ejecuta la APK.
