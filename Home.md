@@ -1,7 +1,7 @@
 ### Índice ###
-- [Descripción del proyecto](#Sobre-discobolo)
-- [Estado del proyecto](#Funcionalidades)
-- [ Requisitos de Discobolo ](#Manual-de-usuario)
+- [Sobre Discóbolo](#Sobre-discobolo)
+- [Funcionalidades](#Funcionalidades)
+- [Manual de usuario](#Manual-de-usuario)
 
 ---
 ### Sobre Discobolo ###
