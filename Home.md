@@ -1,5 +1,3 @@
-![Logo](assets/logo512.png)
-
 ### Índice ###
 - [Descripción del proyecto](#Sobre-discobolo)
 - [Estado del proyecto](#Funcionalidades)
@@ -8,6 +6,8 @@
 ---
 ### Sobre Discobolo ###
 Discobolo es una aplicación de resultados diseñada para que los usuarios puedan acceder rápida y fácilmente a información sobre distintos eventos deportivos.
+
+Este proyecto se encuentra en su versión Beta. Nuestro esquipo esta en proceso de mejorar la aplicación y sus funcionalidades. Con el objetivo de obtener un feedback de los usuarios hemos publicado esta versión con la cual veremos los errores que hay en nuestro proyecto para poder corregirlos y las preferencias de nuestros usuarios.
 
 #### Tecnologías utilizadas ####
 Discobolo está siendo desarrollado empleando las siguientes herramientas:
@@ -20,4 +20,5 @@ Discobolo está siendo desarrollado empleando las siguientes herramientas:
 //TODO
 
 ### Manual de usuario ###
+#### Instalación ####
 //TODO
